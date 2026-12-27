@@ -173,6 +173,6 @@ NotificationTest.java:8: error: Notification is abstract; cannot be instantiated
  
 ## AI use statement
  
-I used Claude (an AI assistant by Anthropic). It checked my code against the requirements, compiled and ran it, and pointed out fixes. It also drafted this README, including the written answers and the compiler error experiments.
+I used Claude (an AI assistant by Anthropic). It checked my code against the requirements and pointed out fixes. It also drafted how my README should look like, including how i should write answers and the compiler error experiments in the README.
 
 
